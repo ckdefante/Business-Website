@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            
+        }
+
+        header {
+            background-color: #6F4E37;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            
+        }
+        .logo {
+            width: 70px;
+            height: 70px;
+            margin-left: 0px;
+        }
+
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #654335;
+            padding: 0.5rem 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1rem;
+            padding: 0.5rem 1rem;
+        }
+
+        nav a:hover {
+            background-color: #0074D9;
+            border-radius: 4px;
+        }
+
+        .container {
+            padding: 2rem;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .section {
+            margin-bottom: 3rem;
+        }
+
+        .section h2 {
+            text-align: center;
+            margin-bottom: 1rem;
+            color: #6F4E37;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .service {
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .service:hover {
+            transform: translateY(-10px);
+        }
+
+        .service-content {
+            padding: 1rem;
+        }
+
+        .service-content h3 {
+            margin: 0 0 1rem 0;
+            color: #6F4E37;
+        }
+
+        .service-content p {
+            color: #555;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #432D2B;
+            color: white;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+
+        footer a {
+            color: #FFD700;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="C:\Users\user\Downloads\BusinessWebsite-main\coffee.JPG" alt="Logo" class="logo">
+        <h1>The Daily Caffeinator</h1>
+        <p>Find your favorite Daily drinks</p>
+    </header>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <div class="container">
+        <section id="about" class="section">
+            <h2>About Us</h2>
+            <p>At The Daily Caffeinator, we are dedicated to serving up the perfect cup of coffee to start your day off right. Our expertly crafted hot and iced coffee drinks are made with the finest ingredients to ensure a delicious and satisfying experience.
+
+                Whether you prefer a classic espresso or a refreshing cold brew, we have something for every coffee lover. Our menu features a variety of specialty drinks, from lattes to cappuccinos, all made with love and care.
+                
+                Come visit us at our cozy coffee shop and let our friendly baristas whip up your favorite coffee creation. We believe that a great cup of coffee can make any day better, and we are here to make sure you have the best coffee experience possible.</p>
+        </section>
+        <section id="services" class="section">
+            <h2>Our Services</h2>
+            <div class="services">
+                <div class="service">
+                    <div class="service-content">
+                        <h3> Personalized Brewing Experience</h3>
+                        <p> Offer a service where customers can personalize their coffee, including bean selection, grind size, brewing method (e.g., pour-over, French press, AeroPress, or espresso), and strength preference </p>
+                    </div>
+                </div>
+                <div class="service">
+                    <div class="service-content">
+                        <h3>Coffee Pairing Recommendations</h3>
+                        <p>Provide curated food pairings with coffee, such as pastries, desserts, or even savory options that complement the flavor profile of the selected coffee.Enhances the overall experience by introducing customers to harmonious flavor combinations.</p>
+                    </div>
+                </div>
+                <div class="service">
+                    <div class="service-content">
+                        <h3>Coffee Subscription and Workshops</h3>
+                        <p>Create a subscription service where customers can receive freshly roasted beans at regular intervals, along with occasional brewing tips or recipes.Builds customer loyalty and encourages exploration of new flavors and brewing techniques.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="section">
+            <h2>Contact Us</h2>
+            <p>We would love to hear from you! Reach out to us at <a href="@thedailycaffeinator.com">business.email@example.com</a> or call us at (123) 456-7890.</p>
+        </section>
+    </div>
+    <footer>
+        <p>&copy; 2025 thedailycaffeinator.com All rights reserved. <a href="#">Privacy Policy</a></p>
+    </footer>
+</body>
+</html>
